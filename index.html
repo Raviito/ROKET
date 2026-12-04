@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkyRush — Flight Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✈</span><span>SKYRUSH</span></div>
+    <div class="wallet">DEMO BALANCE <strong id="balance">1,000</strong> <small>COINS</small></div>
+  </header>
+
+  <section class="game-card">
+    <div class="game-head">
+      <span class="live-dot"></span><span>FLIGHT ROUND</span>
+      <span class="round" id="round">#001</span>
+    </div>
+    <div class="sky" id="sky">
+      <div class="stars"></div>
+      <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+      <div class="multiplier" id="multiplier">1.00×</div>
+      <div class="status" id="status">READY FOR TAKEOFF</div>
+      <svg class="flight-path" viewBox="0 0 340 210" preserveAspectRatio="none" aria-hidden="true">
+        <path id="pathLine" d="M12 195" />
+      </svg>
+      <div class="plane" id="plane">✈</div>
+      <div class="horizon"></div>
+    </div>
+    <div class="history-wrap"><span>LAST FLIGHTS</span><div class="history" id="history"><i>—</i><i>—</i><i>—</i></div></div>
+  </section>
+
+  <section class="controls">
+    <div class="bet-row">
+      <label for="bet">DEMO BET</label>
+      <div class="bet-control">
+        <button id="minus" aria-label="Decrease bet">−</button>
+        <input id="bet" type="number" min="10" max="1000" step="10" value="50">
+        <button id="plus" aria-label="Increase bet">+</button>
+      </div>
+    </div>
+    <div class="quick-bets"><button data-bet="50">50</button><button data-bet="100">100</button><button data-bet="250">250</button><button data-bet="500">500</button></div>
+    <button class="action" id="play">START FLIGHT</button>
+    <p class="message" id="message">Practice with virtual coins. No real money or prizes.</p>
+  </section>
+  <footer>SKYRUSH DEMO · Virtual coins only · For entertainment</footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
